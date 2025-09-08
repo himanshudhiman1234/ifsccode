@@ -1,0 +1,18 @@
+1.clone and install
+PORT=3000
+MONGODB_URI=mongodb://localhost:27017/ifsc_db
+REDIS_URL=redis://127.0.0.1:6379
+DB_STALE_DAYS=7
+REDIS_TTL_SECONDS=300
+LOG_LEVEL=info
+
+2. cp .env.example .env
+
+3.PORT=3000
+MONGODB_URI=mongodb://localhost:27017/ifsc_db
+REDIS_URL=redis://127.0.0.1:6379
+DB_STALE_DAYS=7
+REDIS_TTL_SECONDS=300
+
+
+4.npm run start
